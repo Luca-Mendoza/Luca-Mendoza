@@ -42,14 +42,6 @@ class Profile {
       stack: ['Angular Material', 'Angular', 'NgRx', 'CSS', 'Git', 'ClickUp', 'Figma', 'HTML', 'Tailwind', 'TypeScript']
     },
     {
-      company: 'XTECHARG',
-      role: 'Lead Full-Stack Engineer',
-      period: 'JUL 2025 – MAR 2026',
-      type: 'Freelance Professional',
-      description: 'Technical leadership and end-to-end development of high-performance B2B SaaS platform. Modular architecture, payment gateways, AI chat assistant, and advanced store configuration.',
-      stack: ['Angular', 'NestJS', 'PostgreSQL', 'TypeORM', 'OAuth2/Google API', 'Docker', 'Dokploy', 'Angular Material', 'Tailwind CSS', 'GitHub Actions', 'OpenAI API']
-    },
-    {
       company: 'Los Jazmines',
       role: 'Lead Full-Stack Engineer',
       period: 'OCT 2024 – JUN 2025',
